@@ -3,7 +3,7 @@
 - 🌱 I’m currently learning everything
 - 💞️ I’m looking to collaborate on nothing
 - 📫 How to reach me areehantguptabusiness@gmail.com
-- 😄 Pronouns: HIM
+- 😄 Pronouns: 
 - ⚡ Fun fact: ...
 
 <!---
